@@ -1,13 +1,10 @@
 name: probe plain
-
 on:
   pull_request:
     types: [opened, edited, synchronize, reopened, ready_for_review]
     branches: [main]
-  workflow_dispatch:
-
 jobs:
-  echo:
+  e:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "ran: ${{ github.event_name }}"
+      - run: echo ok
