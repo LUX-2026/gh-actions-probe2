@@ -1,0 +1,10 @@
+name: probe plain
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened, ready_for_review]
+    branches: [main]
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
