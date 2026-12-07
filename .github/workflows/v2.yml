@@ -1,0 +1,9 @@
+name: v2 types
+on:
+  pull_request_target:
+    types: [opened, edited, synchronize, reopened, ready_for_review]
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
